@@ -1,0 +1,14 @@
+node_modules/
+client/node_modules/
+backend/node_modules/
+.env
+.DS_Store
+dist/
+build/
+
+# Capacitor
+android/
+ios/
+
+# Editor
+.vscode/

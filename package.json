@@ -1,0 +1,13 @@
+{
+  "name": "en-camino",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+  "start": "concurrently --names \"frontend,backend\" --kill-others-on-fail \"npm:dev:frontend\" \"npm:dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
